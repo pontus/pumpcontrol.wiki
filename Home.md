@@ -1,4 +1,4 @@
 Welcome to the pumpcontrol wiki!
 
-> [!HEJA]
+> [!NOTE]
 > Heja
